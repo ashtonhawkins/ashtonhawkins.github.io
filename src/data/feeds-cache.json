@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-01T08:12:42.063Z",
+  "updatedAt": "2026-12-01T20:04:10.534Z",
   "watching": {
-    "lastUpdated": "2026-12-01T08:12:42.063Z",
+    "lastUpdated": "2026-12-01T20:04:10.534Z",
     "recentItems": [
       {
         "title": "The Omega Man",
@@ -34,20 +34,8 @@
     ],
     "trakt": [],
     "goodreads": [],
-    "lastfm": [
-      {
-        "name": "Someday, Somewhere",
-        "title": "Someday, Somewhere",
-        "artist": "Jungle"
-      }
-    ],
-    "spotify": [
-      {
-        "name": "Someday, Somewhere",
-        "title": "Someday, Somewhere",
-        "artist": "Jungle"
-      }
-    ],
+    "lastfm": [],
+    "spotify": [],
     "x": []
   }
 }
